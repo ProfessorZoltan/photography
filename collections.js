@@ -7,7 +7,18 @@ const COLLECTIONS = [
     title: "Collection 01",
     folder: "photos/collection-01",
     photos: [
-      // Run tools/import-collection.ps1 to copy the photos and fill in this list.
+      "01_open_window.jpg",
+      "02_highway.jpg",
+      "03_roofs_and_sea.jpg",
+      "04_dune_fence.jpg",
+      "05_spider_webs.jpg",
+      "06_burned_stalk.jpg",
+      "07_stone_paving.jpg",
+      "08_bridge_shadow.jpg",
+      "09_curved_brick.jpg",
+      "10_boy_with_bubbles.jpg",
+      "11_square_opening.jpg",
+      "12_gull.jpg"
     ]
   }
 ];
