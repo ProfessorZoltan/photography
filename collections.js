@@ -20,5 +20,26 @@ const COLLECTIONS = [
       "11_square_opening.jpg",
       "12_gull.jpg"
     ]
+  },
+  {
+    id: "02",
+    title: "Collection 02",
+    folder: "photos/collection-02",
+    photos: [
+    ]
+  },
+  {
+    id: "03",
+    title: "Collection 03",
+    folder: "photos/collection-03",
+    photos: [
+    ]
+  },
+  {
+    id: "04",
+    title: "Collection 04",
+    folder: "photos/collection-04",
+    photos: [
+    ]
   }
 ];
