@@ -26,6 +26,10 @@ const COLLECTIONS = [
     title: "Collection 02",
     folder: "photos/collection-02",
     photos: [
+      "01_two_players.jpg",
+      "02_boy_in_profile.jpg",
+      "03_girl_crouching.jpg",
+      "05_boy_fishing.jpg"
     ]
   },
   {
@@ -33,6 +37,9 @@ const COLLECTIONS = [
     title: "Collection 03",
     folder: "photos/collection-03",
     photos: [
+      "01_shell.jpg",
+      "02_horses_back.jpg",
+      "03_peanut.jpg"
     ]
   },
   {
@@ -40,6 +47,21 @@ const COLLECTIONS = [
     title: "Collection 04",
     folder: "photos/collection-04",
     photos: [
+      "01_great_tree.jpg",
+      "02_church_door.jpg",
+      "03_house_and_gate.jpg",
+      "04_clothesline.jpg",
+      "05_running_feet.jpg",
+      "06_bare_feet_on_sacks.jpg",
+      "07_axe_and_boots.jpg",
+      "08_man_on_chair.jpg",
+      "09_workshop.jpg",
+      "10_hands_at_work.jpg",
+      "11_dog_in_courtyard.jpg",
+      "12_sleeping_dog.jpg",
+      "13_chicken_shadows.jpg",
+      "14_woman_in_smoke.jpg",
+      "15_light_through_boards.jpg"
     ]
   }
 ];
