@@ -21,6 +21,11 @@ $manifest = Join-Path $siteRoot "collections.js"
 
 if (-not (Test-Path -LiteralPath $Source)) { throw "Source folder not found: $Source" }
 
+$sourceFull = (Resolve-Path -LiteralPath $Source).Path.TrimEnd('\', '/')
+if ($sourceFull -ieq $target.TrimEnd('\', '/')) {
+  throw "Source is the site's own photo folder. Use a folder outside the site, or list the files in collections.js by hand."
+}
+
 $extensions = @(".jpg", ".jpeg", ".png", ".webp", ".gif")
 $files = Get-ChildItem -LiteralPath $Source -File |
   Where-Object { $extensions -contains $_.Extension.ToLower() } |
