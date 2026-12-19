@@ -63,5 +63,16 @@ const COLLECTIONS = [
       "14_woman_in_smoke.jpg",
       "15_light_through_boards.jpg"
     ]
+  },
+  {
+    id: "05",
+    title: "Collection 05",
+    folder: "photos/collection-05",
+    photos: [
+      "01_beach_house.jpg",
+      "02_storm_over_houses.jpg",
+      "03_piling_in_water.jpg",
+      "04_star_lights.jpg"
+    ]
   }
 ];
