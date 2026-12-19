@@ -74,5 +74,18 @@ const COLLECTIONS = [
       "03_piling_in_water.jpg",
       "04_star_lights.jpg"
     ]
+  },
+  {
+    id: "06",
+    title: "Collection 06",
+    folder: "photos/collection-06",
+    photos: [
+      "01_peach.jpg",
+      "02_rock_with_goggles.jpg",
+      "03_bare_tree.jpg",
+      "04_dogs_with_stick.jpg",
+      "05_figurine.jpg",
+      "06_cat_through_glass.jpg"
+    ]
   }
 ];
