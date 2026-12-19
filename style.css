@@ -22,8 +22,10 @@ h1 {
 
 nav {
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
-  gap: 24px;
+  gap: 4px 24px;
+  padding-bottom: 8px;
   border-bottom: 1px solid #ddd;
 }
 
@@ -32,8 +34,8 @@ nav a {
   color: #888;
   font-size: 14px;
   text-decoration: none;
+  white-space: nowrap;
   border-bottom: 1px solid transparent;
-  margin-bottom: -1px;
 }
 
 nav a:hover { color: #111; }
