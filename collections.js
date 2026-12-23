@@ -101,5 +101,20 @@ const COLLECTIONS = [
       "DSC_1347_adams_web.jpg",
       "DSC_1351_stieglitz_web.jpg"
     ]
+  },
+  {
+    id: "08",
+    title: "Collection 08",
+    folder: "photos/collection-08",
+    photos: [
+      "01.jpg",
+      "02.jpg",
+      "03.jpg",
+      "04.jpg",
+      "05.jpg",
+      "06.jpg",
+      "07.jpg",
+      "08.jpg"
+    ]
   }
 ];
