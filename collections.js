@@ -87,5 +87,19 @@ const COLLECTIONS = [
       "05_figurine.jpg",
       "06_cat_through_glass.jpg"
     ]
+  },
+  {
+    id: "07",
+    title: "Collection 07",
+    folder: "photos/collection-07",
+    photos: [
+      "DSC_1292_adams_web.jpg",
+      "DSC_1301_stieglitz_web.jpg",
+      "DSC_1313_weston_web.jpg",
+      "DSC_1340_adams_web.jpg",
+      "DSC_1346_stieglitz_web.jpg",
+      "DSC_1347_adams_web.jpg",
+      "DSC_1351_stieglitz_web.jpg"
+    ]
   }
 ];
